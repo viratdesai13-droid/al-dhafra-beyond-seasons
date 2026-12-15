@@ -1,6 +1,6 @@
 al-dhafra-beyond-seasons
 
-Souq Beyond Seasons is a producer-owned Al Dhafra Community Cooperative (UAE Federal Decree-Law No. 6 of 2022) empowering 248 farming and artisan families across five towns—Liwa Oasis, Madinat Zayed, Ghiyathi, Al Mirfa, and Delma Island—to turn short winter festival peaks (such as the Liwa International Festival) into steady, 12-month income.
+Souq Beyond Seasons is a producer-owned Al Dhafra Community Cooperative empowering 248 farming and artisan families across five towns—Liwa Oasis, Madinat Zayed, Ghiyathi, Al Mirfa, and Delma Island—to turn short winter festival peaks (such as the Liwa International Festival) into steady, 12-month income.
 
 What Makes It Work
 
