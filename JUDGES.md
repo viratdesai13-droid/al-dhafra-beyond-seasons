@@ -4,12 +4,12 @@
 * **GitHub Repository:** [viratdesai13-droid/al-dhafra-beyond-seasons](https://github.com/viratdesai13-droid/al-dhafra-beyond-seasons) (`https://github.com/viratdesai13-droid/al-dhafra-beyond-seasons`)
 * **Live Interactive Website (GitHub Pages):** [Souq Beyond Seasons](https://viratdesai13-droid.github.io/al-dhafra-beyond-seasons/) (`https://viratdesai13-droid.github.io/al-dhafra-beyond-seasons/`)
 * **Firmware & Robotics Source Code:** [`firmware/souq_cold_hub.ino`](./firmware/souq_cold_hub.ino) | [`firmware/spike_optical_sorter.py`](./firmware/spike_optical_sorter.py)
-* **Complete Project Guide, Wiring & Schematics:** [`Souq_Beyond_Seasons_Complete_Project_Guide.pdf`](./Souq_Beyond_Seasons_Complete_Project_Guide.pdf)
+* **Complete Technical Manuals, Wiring & Blueprints:** [`Souq Prototype.pdf`](./Souq%20Prototype.pdf) | [`Souq_Beyond_Seasons_Complete_Project_Guide.pdf`](./Souq_Beyond_Seasons_Complete_Project_Guide.pdf) | [`Souq_Beyond_Seasons_Al_Dhafra_Blueprint.pdf`](./Souq_Beyond_Seasons_Al_Dhafra_Blueprint.pdf)
 
 ---
 
 ## 1. Hardware Proof (Working Physical Prototype)
-Our integrated benchtop MVP demonstrates the **Madinat Zayed Solar Cold-Chain & Optical Sorting Hub** using a **LEGO SPIKE Prime** gravity sorting chute paired with an **ELEGOO Mega 2560** solar-powered cold-storage and RFID traceability controller.
+Our integrated benchtop MVP demonstrates the **Madinat Zayed Solar Cold-Chain & Optical Sorting Hub** using a **LEGO SPIKE Prime** optical sorting system paired with an **ELEGOO Mega 2560** solar-powered cold-storage and RFID traceability controller.
 
 * **Watch Working Core Demo (YouTube):** [https://youtu.be/YRBhvAVvtJE](https://youtu.be/YRBhvAVvtJE)
 * **Prototype Physical Setup Photo:**
@@ -22,11 +22,10 @@ Our integrated benchtop MVP demonstrates the **Madinat Zayed Solar Cold-Chain & 
   * [`S5 Prototype (1).mp4`](./S5%20Prototype%20(1).mp4)
   * [`1st tester (1) (1).mp4`](./1st%20tester%20(1)%20(1).mp4)
   * [`2nd tester 1_compressed.mp4`](./2nd%20tester%201_compressed.mp4)
-* **Full Wiring Diagrams & Mechanical Build Steps:** See [`Souq_Beyond_Seasons_Complete_Project_Guide.pdf`](./Souq_Beyond_Seasons_Complete_Project_Guide.pdf) (Pages 7–15).
 
 ---
 
-## 2. How It Works (End-to-End Data Flow & Architecture)
+## 2. How It Works (End-to-End Data Flow, Wiring & Schematics)
 The prototype executes a 5-stage intake, grading, payout, and cold-chain traceability pipeline:
 
 1. **Producer Check-In (`MFRC522 RFID`, SPI Pins `50–53`, RST `Pin 5`):** Producer taps their White RFID Card (`uidByte[0] % 2 == 0`); buzzer beeps (`1500 Hz`) and the 16×2 LCD logs `ID: SBS-2026-LD / Fatima (Liwa)`.
@@ -36,6 +35,11 @@ The prototype executes a 5-stage intake, grading, payout, and cold-chain traceab
 3. **Instant Crate Counting & Cash Advance (`HC-SR04 Ultrasonic`, Pins `9 & 10`):** Fast 45 ms polling loop detects Grade A crates strictly within a `3 cm–5 cm` window (`MIN_DIST = 3`, `MAX_DIST = 5`), increments `+1` crate, and calculates **65 AED** upfront cash advance (65% of a 100 AED crate) live on the LCD.
 4. **3-Zone Solar Climate Monitoring & Heat Alarm (`DHT11` Pin `2`, Zone Button Pin `4`):** Cycles LCD Line 2 across `Z1 Freezer: -18C`, `Z2 Chiller: 3.5C`, and live `Z3 Vault` DHT11 temperature. If temperature exceeds `> 28.0°C`, Green LED (`Pin 6`) turns OFF, Red LED (`Pin 7`) turns ON, and Buzzer (`Pin 8`) sounds a `2000 Hz` spoilage alarm.
 5. **Batch Provenance & Buyer Verification (`Blue RFID Keyfob`, `uidByte[0] % 2 != 0`):** QC operator and hospitality buyers tap the Blue Batch Tag (`BCH-26-310: OK / ADAFSA GRADE A`), while online/Amazon shoppers scan the matching QR sticker.
+
+### Wiring Diagrams, Schematics & Mechanical Build Guides
+* **System Operational Flowchart & ELEGOO Mega 2560 Breadboard Wiring Diagram:** See [`Souq_Beyond_Seasons_Complete_Project_Guide.pdf`](./Souq_Beyond_Seasons_Complete_Project_Guide.pdf) (**Page 7**) & [`Souq Prototype.pdf`](./Souq%20Prototype.pdf) (**Page 9**)
+* **LEGO SPIKE Prime Port Connection & Sorting Circuit Diagrams:** See [`Souq_Beyond_Seasons_Complete_Project_Guide.pdf`](./Souq_Beyond_Seasons_Complete_Project_Guide.pdf) (**Page 8**) & [`Souq Prototype.pdf`](./Souq%20Prototype.pdf) (**Pages 10, 13 & 18**)
+* **Complete Hardware & Electrical Block Diagram + Master Pin Tables:** See [`Souq_Beyond_Seasons_Complete_Project_Guide.pdf`](./Souq_Beyond_Seasons_Complete_Project_Guide.pdf) (**Pages 10–11**) & [`Souq Prototype.pdf`](./Souq%20Prototype.pdf) (**Pages 3–4**)
 
 ---
 
@@ -57,7 +61,7 @@ The prototype executes a 5-stage intake, grading, payout, and cold-chain traceab
 ## 4. What Is Novel & Where to See It
 1. **Dual-UID RFID Producer Payout + Batch Provenance Logic ([`firmware/souq_cold_hub.ino`](./firmware/souq_cold_hub.ino)):** Uses a single MFRC522 reader (`uidByte[0] % 2 == 0` vs. `!= 0`) to distinguish farmer check-in passes (`SBS-2026-LD`, triggering 65% instant upfront cash calculation) from ADAFSA Grade A shipping seals (`BCH-26-310`) without needing cloud connectivity in remote desert hubs.
 2. **Noise-Filtered `3–5 cm` Ultrasonic Crate Window + `45 ms` Non-Blocking LCD Refresh ([`firmware/souq_cold_hub.ino`](./firmware/souq_cold_hub.ino)):** Prevents false double-counts and LCD screen flicker during physical crate handoffs from the LEGO SPIKE chute onto the solar cold-storage base.
-3. **Producer-Owned `80/20` Cooperative & Reverse-Souq Model ([`index.html`](./index.html), Chapters 02–04):** Combines zero-waste Grade B upcycling (Al Mirfa Date Dibs kitchens) with sponsored corporate pop-ups and QR-linked Majlis unboxing boxes.
+3. **Producer-Owned `80/20` Cooperative & Reverse-Souq Model ([`index.html`](./index.html), Chapters 02–04 & [`Souq_Beyond_Seasons_Al_Dhafra_Blueprint.pdf`](./Souq_Beyond_Seasons_Al_Dhafra_Blueprint.pdf)):** Combines zero-waste Grade B upcycling (Al Mirfa Date Dibs kitchens) with sponsored corporate pop-ups and QR-linked Majlis unboxing boxes.
 
 ---
 
@@ -69,4 +73,4 @@ The prototype executes a 5-stage intake, grading, payout, and cold-chain traceab
 | **RFID Check-In, Crate Counter & Heat Alarm (`ELEGOO Mega 2560`)** | **LIVE (Real)** | Physical MFRC522 RFID reader, HC-SR04 ultrasonic sensor (`3–5 cm`), DHT11 temperature sensor (`>28°C` alarm), zone push button, LEDs, buzzer, and 16×2 LCD execute live firmware. |
 | **Interactive Cooperative Web Blueprint (`index.html`)** | **LIVE (Deployed Web App)** | Hosted live at [https://viratdesai13-droid.github.io/al-dhafra-beyond-seasons/](https://viratdesai13-droid.github.io/al-dhafra-beyond-seasons/). |
 | **Z1 Freezer (`-18°C`) & Z2 Chiller (`3.5°C`) Readings** | **SIMULATED (Display Modes)** | Zones 1 and 2 display target setpoints (`-18C` / `3.5C`) on the LCD toggle, while Zone 3 (`Dry Vault`) displays live ambient temperature from the physical DHT11 sensor. |
-| **248-Family Cooperative Scale & Micro-Depots** | **ARCHITECTURAL PROJECTION** | Full-scale 5-town milk-run logistics, ADAFSA commercial facility, and `80/20` financial waterfall are modeled in [`Souq_Beyond_Seasons_Al_Dhafra_Blueprint.docx`](./Souq_Beyond_Seasons_Al_Dhafra_Blueprint.docx). |
+| **248-Family Cooperative Scale & Micro-Depots** | **ARCHITECTURAL PROJECTION** | Full-scale 5-town milk-run logistics, ADAFSA commercial facility, and `80/20` financial waterfall are modeled in [`Souq_Beyond_Seasons_Al_Dhafra_Blueprint.pdf`](./Souq_Beyond_Seasons_Al_Dhafra_Blueprint.pdf). |
