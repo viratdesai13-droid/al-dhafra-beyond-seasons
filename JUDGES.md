@@ -8,11 +8,12 @@
   * [`01_Wiring_Schematics_and_Hardware_Specs.pdf`](./01_Wiring_Schematics_and_Hardware_Specs.pdf) (End-to-End Flowchart, Electrical Block Diagram & Pinout Tables)
   * [`02_Assembly_Diagram_and_Test_Cases.pdf`](./02_Assembly_Diagram_and_Test_Cases.pdf) (3-Zone Cold-Hub Assembly Diagram & All 8 Validation Test Cases)
   * [`03_Cooperative_Model_Diagram_and_Sources.pdf`](./03_Cooperative_Model_Diagram_and_Sources.pdf) (80/20 Value Waterfall Diagram, Zero-Waste Loop & Official References)
+  * [`Souq_Beyond_Seasons_Wiring_and_Code_Reference.pdf`](./Souq_Beyond_Seasons_Wiring_and_Code_Reference.pdf) (Complete Circuit Schematics, Hardware Photo, SPIKE Word Blocks & Tested C++ Code)
   * [`Souq_Prototype_Technical_Manual.pdf`](./Souq_Prototype_Technical_Manual.pdf) (Step-by-Step Mechanical Build Guide, Safety Checks & Alignment Test)
-* **Full Reference Manuals & Presentations (PDF):**
-  * [`Souq_Beyond_Seasons_Final_Presentation.pdf`](./Souq_Beyond_Seasons_Final_Presentation.pdf) | [`Souq_Beyond_Seasons__Al_Dhafra_Pitch_Deck.pdf`](./Souq_Beyond_Seasons_Al_Dhafra_Pitch_Deck.pdf)
-
-  * [`Souq_Beyond_Seasons_Complete_Project_Guide.pdf`](./Souq_Beyond_Seasons_Complete_Project_Guide.pdf) | [`Souq_Beyond_Seasons_Al_Dhafra_Blueprint.pdf`](./Souq_Beyond_Seasons_Al_Dhafra_Blueprint.pdf)
+* **Story, Pitch Decks & Full Blueprints (PDF):**
+  * [`Souq_Beyond_Seasons_Story_and_Demo_Script.pdf`](./Souq_Beyond_Seasons_Story_and_Demo_Script.pdf) | [`Souq_Beyond_Seasons_Final_Presentation.pdf`](./Souq_Beyond_Seasons_Final_Presentation.pdf)
+  * [`Souq_Beyond_Seasons__Al_Dhafra_Pitch_Deck.pdf`](./Souq_Beyond_Seasons__Al_Dhafra_Pitch_Deck.pdf) | [`Souq_Beyond_Seasons_Complete_Project_Guide.pdf`](./Souq_Beyond_Seasons_Complete_Project_Guide.pdf)
+  * [`Souq_Beyond_Seasons_Al_Dhafra_Blueprint.pdf`](./Souq_Beyond_Seasons_Al_Dhafra_Blueprint.pdf)
 
 ---
 
@@ -22,9 +23,7 @@ Our integrated benchtop MVP demonstrates the **Madinat Zayed Solar Cold-Chain & 
 * **Watch Working Core Demo (YouTube):** [https://youtu.be/YRBhvAVvtJE](https://youtu.be/YRBhvAVvtJE)
 * **Prototype Physical Setup Photo:**
   ![Prototype Physical Setup](./Prototype%20Physical%20Setup%201.jpeg)
-* **Local Repository Video Files (Backup — Intro, Design Thinking Stages S1–S5 & 2 Testers):**
 * **Local Repository Video Files (Backup — click "View raw" to download, or watch the combined video on YouTube above):**
-
   * [`S1 Introduction (1).mp4`](./S1%20Introduction%20(1).mp4)
   * [`S2 Empathize (1).mp4`](./S2%20Empathize%20(1).mp4)
   * [`S3 Define (1).mp4`](./S3%20Define%20(1).mp4)
@@ -36,7 +35,7 @@ Our integrated benchtop MVP demonstrates the **Madinat Zayed Solar Cold-Chain & 
 ---
 
 ## 2. How It Works (End-to-End Data Flow, Wiring & Schematics)
-The prototype executes a 5-stage intake, grading, payout, and cold-chain traceability pipeline (illustrated in [`01_Wiring_Schematics_and_Hardware_Specs.pdf`](./01_Wiring_Schematics_and_Hardware_Specs.pdf) and [`02_Assembly_Diagram_and_Test_Cases.pdf`](./02_Assembly_Diagram_and_Test_Cases.pdf)):
+The prototype executes a 5-stage intake, grading, payout, and cold-chain traceability pipeline (illustrated in [`Souq_Beyond_Seasons_Wiring_and_Code_Reference.pdf`](./Souq_Beyond_Seasons_Wiring_and_Code_Reference.pdf), [`01_Wiring_Schematics_and_Hardware_Specs.pdf`](./01_Wiring_Schematics_and_Hardware_Specs.pdf), and [`02_Assembly_Diagram_and_Test_Cases.pdf`](./02_Assembly_Diagram_and_Test_Cases.pdf)):
 
 1. **Producer Check-In (`MFRC522 RFID`, SPI Pins `50–53`, RST `Pin 5`):** Producer taps their White RFID Card (`uidByte[0] % 2 == 0`); buzzer beeps (`1500 Hz`) and the 16×2 LCD logs `ID: SBS-2026-LD / Fatima (Liwa)`.
 2. **Optical Harvest Grading (`LEGO SPIKE Prime` Color Sensor + Medium Motor):**
@@ -52,11 +51,11 @@ The prototype executes a 5-stage intake, grading, payout, and cold-chain traceab
 
 ### A. ELEGOO Mega 2560 Cold-Hub Firmware ([`firmware/souq_cold_hub.ino`](./firmware/souq_cold_hub.ino))
 * **Required Libraries:** `MFRC522` (by GithubCommunity), `DHT sensor library` (by Adafruit), plus built-in `SPI.h` and `LiquidCrystal.h`.
-* **Pinout & Pre-Power Safety:** Full pin-by-pin wiring table and `3.3V` RFID isolation checklist are in [`01_Wiring_Schematics_and_Hardware_Specs.pdf`](./01_Wiring_Schematics_and_Hardware_Specs.pdf) and [`Souq_Prototype_Technical_Manual.pdf`](./Souq_Prototype_Technical_Manual.pdf).
+* **Pinout & Pre-Power Safety:** Full pin-by-pin wiring table and `3.3V` RFID isolation checklist are in [`Souq_Beyond_Seasons_Wiring_and_Code_Reference.pdf`](./Souq_Beyond_Seasons_Wiring_and_Code_Reference.pdf) and [`Souq_Prototype_Technical_Manual.pdf`](./Souq_Prototype_Technical_Manual.pdf).
 * **Upload:** Open [`firmware/souq_cold_hub.ino`](./firmware/souq_cold_hub.ino) in **Arduino IDE**, select **Tools > Board > Arduino Mega or Mega 2560**, and click **Upload**.
 
 ### B. LEGO Education SPIKE Prime Code ([`firmware/spike_optical_sorter.py`](./firmware/spike_optical_sorter.py))
-* Open the **LEGO Education SPIKE App > New Project > Python**, paste [`firmware/spike_optical_sorter.py`](./firmware/spike_optical_sorter.py), connect the Large Hub, and press **Play** (runs async `conveyor_and_sorter()` and `door_loop()`).
+* Open the **LEGO Education SPIKE App > New Project > Python**, paste [`firmware/spike_optical_sorter.py`](./firmware/spike_optical_sorter.py), connect the Large Hub, and press **Play** (or view the visual Word Blocks logic in [`Souq_Beyond_Seasons_Wiring_and_Code_Reference.pdf`](./Souq_Beyond_Seasons_Wiring_and_Code_Reference.pdf)).
 
 ### C. Live Interactive Cooperative Blueprint ([`index.html`](./index.html))
 * Open **[https://viratdesai13-droid.github.io/al-dhafra-beyond-seasons/](https://viratdesai13-droid.github.io/al-dhafra-beyond-seasons/)** (or open [`index.html`](./index.html) locally in any browser) to explore all 5 interactive chapters (`The Story`, `4-Stage Journey`, `Doorstep Experience`, `Risk Safeguards`, and `12-Month Cycle`).
