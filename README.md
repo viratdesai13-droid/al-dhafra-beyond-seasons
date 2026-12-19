@@ -1,5 +1,7 @@
 al-dhafra-beyond-seasons
 
+> **Judges Start Here:** View our complete working MVP proof, wiring notes, and live vs. simulated breakdown in **[`JUDGES.md`](./JUDGES.md)**.
+
 Souq Beyond Seasons is a producer-owned Al Dhafra Community Cooperative empowering 248 farming and artisan families across five towns—Liwa Oasis, Madinat Zayed, Ghiyathi, Al Mirfa, and Delma Island—to turn short winter festival peaks (such as the Liwa International Festival) into steady, 12-month income.
 
 What Makes It Work
