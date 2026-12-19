@@ -35,7 +35,10 @@ Our integrated benchtop MVP demonstrates the **Madinat Zayed Solar Cold-Chain & 
 ---
 
 ## 2. How It Works (End-to-End Data Flow, Wiring & Schematics)
-The prototype executes a 5-stage intake, grading, payout, and cold-chain traceability pipeline (illustrated in [`Souq_Beyond_Seasons_Wiring_and_Code_Reference.pdf`](./Souq_Beyond_Seasons_Wiring_and_Code_Reference.pdf), [`01_Wiring_Schematics_and_Hardware_Specs.pdf`](./01_Wiring_Schematics_and_Hardware_Specs.pdf), and [`02_Assembly_Diagram_and_Test_Cases.pdf`](./02_Assembly_Diagram_and_Test_Cases.pdf)):
+
+![End-to-End Prototype Operational Flowchart](./souq_beyond_seasons_flowchart.jpg)
+
+The prototype executes a 5-stage intake, grading, payout, and cold-chain traceability pipeline (with detailed circuit schematics and test cases in [`Souq_Beyond_Seasons_Wiring_and_Code_Reference.pdf`](./Souq_Beyond_Seasons_Wiring_and_Code_Reference.pdf), [`01_Wiring_Schematics_and_Hardware_Specs.pdf`](./01_Wiring_Schematics_and_Hardware_Specs.pdf), and [`02_Assembly_Diagram_and_Test_Cases.pdf`](./02_Assembly_Diagram_and_Test_Cases.pdf)):
 
 1. **Producer Check-In (`MFRC522 RFID`, SPI Pins `50–53`, RST `Pin 5`):** Producer taps their White RFID Card (`uidByte[0] % 2 == 0`); buzzer beeps (`1500 Hz`) and the 16×2 LCD logs `ID: SBS-2026-LD / Fatima (Liwa)`.
 2. **Optical Harvest Grading (`LEGO SPIKE Prime` Color Sensor + Medium Motor):**
