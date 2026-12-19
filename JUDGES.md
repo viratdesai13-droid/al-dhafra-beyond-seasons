@@ -12,7 +12,7 @@
   * [`Souq_Prototype_Technical_Manual.pdf`](./Souq_Prototype_Technical_Manual.pdf) (Step-by-Step Mechanical Build Guide, Safety Checks & Alignment Test)
 * **Story, Pitch Decks & Full Blueprints (PDF):**
   * [`Souq_Beyond_Seasons_Story_and_Demo_Script.pdf`](./Souq_Beyond_Seasons_Story_and_Demo_Script.pdf) | [`Souq_Beyond_Seasons_Final_Presentation.pdf`](./Souq_Beyond_Seasons_Final_Presentation.pdf)
-  * [`Souq_Beyond_Seasons_Al_Dhafra_Pitch_Deck.pdf`](./Souq_Beyond_Seasons__Al_Dhafra_Pitch_Deck.pdf) | [`Souq_Beyond_Seasons_Complete_Project_Guide.pdf`](./Souq_Beyond_Seasons_Complete_Project_Guide.pdf)
+  * [`Souq_Beyond_Seasons_Al_Dhafra_Pitch_Deck.pdf`](./Souq_Beyond_Seasons_Al_Dhafra_Pitch_Deck.pdf) | [`Souq_Beyond_Seasons_Complete_Project_Guide.pdf`](./Souq_Beyond_Seasons_Complete_Project_Guide.pdf)
   * [`Souq_Beyond_Seasons_Al_Dhafra_Blueprint.pdf`](./Souq_Beyond_Seasons_Al_Dhafra_Blueprint.pdf)
 
 ---
