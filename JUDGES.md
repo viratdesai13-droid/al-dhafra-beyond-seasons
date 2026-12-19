@@ -10,7 +10,8 @@
   * [`03_Cooperative_Model_Diagram_and_Sources.pdf`](./03_Cooperative_Model_Diagram_and_Sources.pdf) (80/20 Value Waterfall Diagram, Zero-Waste Loop & Official References)
   * [`Souq_Prototype_Technical_Manual.pdf`](./Souq_Prototype_Technical_Manual.pdf) (Step-by-Step Mechanical Build Guide, Safety Checks & Alignment Test)
 * **Full Reference Manuals & Presentations (PDF):**
-  * [`Souq_Beyond_Seasons_Final_Presentation.pdf`](./Souq_Beyond_Seasons_Final_Presentation.pdf) | [`Souq_Beyond_Seasons_Al Dhafra_Pitch_Deck.pdf`](./Souq_Beyond_Seasons%20Al%20Dhafra%20Pitch%20Deck.pdf)
+  * [`Souq_Beyond_Seasons_Final_Presentation.pdf`](./Souq_Beyond_Seasons_Final_Presentation.pdf) | [`Souq_Beyond_Seasons__Al_Dhafra_Pitch_Deck.pdf`](./Souq_Beyond_Seasons__Al_Dhafra_Pitch_Deck.pdf)
+
   * [`Souq_Beyond_Seasons_Complete_Project_Guide.pdf`](./Souq_Beyond_Seasons_Complete_Project_Guide.pdf) | [`Souq_Beyond_Seasons_Al_Dhafra_Blueprint.pdf`](./Souq_Beyond_Seasons_Al_Dhafra_Blueprint.pdf)
 
 ---
