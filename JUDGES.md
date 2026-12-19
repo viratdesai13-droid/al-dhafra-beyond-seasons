@@ -23,6 +23,8 @@ Our integrated benchtop MVP demonstrates the **Madinat Zayed Solar Cold-Chain & 
 * **Prototype Physical Setup Photo:**
   ![Prototype Physical Setup](./Prototype%20Physical%20Setup%201.jpeg)
 * **Local Repository Video Files (Backup — Intro, Design Thinking Stages S1–S5 & 2 Testers):**
+* **Local Repository Video Files (Backup — click "View raw" to download, or watch the combined video on YouTube above):**
+
   * [`S1 Introduction (1).mp4`](./S1%20Introduction%20(1).mp4)
   * [`S2 Empathize (1).mp4`](./S2%20Empathize%20(1).mp4)
   * [`S3 Define (1).mp4`](./S3%20Define%20(1).mp4)
