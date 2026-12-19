@@ -7,6 +7,7 @@ al-dhafra-beyond-seasons
 - **Focused Technical & Schematic Guides (PDF):** Split and formatted modular, browser-viewable PDF documentation including `01_Wiring_Schematics_and_Hardware_Specs.pdf`, `02_Assembly_Diagram_and_Test_Cases.pdf`, `03_Cooperative_Model_Diagram_and_Sources.pdf` (featuring the 3D Madinat Zayed Solar Cold-Chain Hub model and 80/20 value waterfall), `Souq_Prototype_Technical_Manual.pdf`, and `Souq_Beyond_Seasons_Wiring_and_Code_Reference.pdf`.
 - **Clean Pitch Decks & Live Demo Script (PDF):** Replaced editable `.pptx` files with browser-viewable PDFs (`Souq_Beyond_Seasons_Final_Presentation.pdf`, `Souq_Beyond_Seasons__Al_Dhafra_Pitch_Deck.pdf`, `Souq_Beyond_Seasons_Al_Dhafra_Blueprint.pdf`, and `Souq_Beyond_Seasons_Story_and_Demo_Script.pdf`) and standardized upfront advance figures to 55%–70% (matching the live 65% prototype payout).
 - **Judges' Proof Guide (`JUDGES.md`):** Added `JUDGES.md` consolidating the YouTube working core demo (`https://youtu.be/YRBhvAVvtJE`), backup `.mp4` download notes, pinouts, novelty highlights, and Live Hardware vs. Simulated boundaries.
+- **Embedded System Data Flowchart (`souq_beyond_seasons_flowchart.jpg`):** Exported and embedded the end-to-end operational data and physical crate flow diagram directly into the main documentation so judges can view the SPIKE Prime-to-ELEGOO workflow immediately without opening a separate PDF.
 
 ## ===============================================
 
