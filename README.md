@@ -8,7 +8,7 @@ al-dhafra-beyond-seasons
 - **Clean Pitch Decks & Live Demo Script (PDF):** Replaced editable `.pptx` files with browser-viewable PDFs (`Souq_Beyond_Seasons_Final_Presentation.pdf`, `Souq_Beyond_Seasons__Al_Dhafra_Pitch_Deck.pdf`, `Souq_Beyond_Seasons_Al_Dhafra_Blueprint.pdf`, and `Souq_Beyond_Seasons_Story_and_Demo_Script.pdf`) and standardized upfront advance figures to 55%–70% (matching the live 65% prototype payout).
 - **Judges' Proof Guide (`JUDGES.md`):** Added `JUDGES.md` consolidating the YouTube working core demo (`https://youtu.be/YRBhvAVvtJE`), backup `.mp4` download notes, pinouts, novelty highlights, and Live Hardware vs. Simulated boundaries.
 
-## ======================================================
+## ===============================================
 
 Souq Beyond Seasons is a producer-owned Al Dhafra Community Cooperative empowering 248 farming and artisan families across five towns—Liwa Oasis, Madinat Zayed, Ghiyathi, Al Mirfa, and Delma Island—to turn short winter festival peaks (such as the Liwa International Festival) into steady, 12-month income.
 
